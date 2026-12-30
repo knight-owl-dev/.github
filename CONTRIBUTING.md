@@ -2,8 +2,7 @@
 
 > Respect your user's time. Every workaround we skip in the
 > infrastructure is a hoop the user has to jump through. Do the long,
-> proper thing once so users get a zero-friction experience. If a fix
-> requires the user to act, the real fix hasn't shipped yet.
+> proper thing once so users get a zero-friction experience.
 
 This philosophy applies to every repository in the organization. When
 contributing, keep it in mind:
